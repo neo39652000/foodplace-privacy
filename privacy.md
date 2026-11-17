@@ -53,5 +53,5 @@ If this policy changes, we will update this page and the date at the top.
 ## Contact
 
 Little Order Studio
-Email: littleorderapp@gmail.com
+Email: littleorderstudio@gmail.com
 Website: www.los.todini.com.au
